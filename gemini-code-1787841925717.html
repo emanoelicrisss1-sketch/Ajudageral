@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Global Digital Hub | Services & Digital Products</title>
+    <style>
+        :root {
+            --bg-color: #0f172a;
+            --card-bg: #1e293b;
+            --accent-color: #38bdf8;
+            --text-main: #f8fafc;
+            --text-muted: #94a3b8;
+        }
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        body {
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            line-height: 1.6;
+        }
+        header {
+            text-align: center;
+            padding: 4rem 2rem;
+            background: linear-gradient(135deg, #1e293b 0%, #0f172a 100%);
+            border-bottom: 1px solid #334155;
+        }
+        header h1 {
+            font-size: 2.5rem;
+            margin-bottom: 1rem;
+            color: var(--accent-color);
+        }
+        header p {
+            font-size: 1.2rem;
+            color: var(--text-muted);
+            max-width: 600px;
+            margin: 0 auto;
+        }
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 3rem 2rem;
+        }
+        .section-title {
+            text-align: center;
+            font-size: 2rem;
+            margin-bottom: 2.5rem;
+            color: var(--text-main);
+        }
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 2rem;
+        }
+        .card {
+            background-color: var(--card-bg);
+            border-radius: 12px;
+            padding: 2rem;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            border: 1px solid #334155;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+        }
+        .card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 25px -5px rgba(56, 189, 248, 0.1);
+            border-color: var(--accent-color);
+        }
+        .card h3 {
+            font-size: 1.4rem;
+            margin-bottom: 1rem;
+            color: var(--accent-color);
+        }
+        .card p {
+            color: var(--text-muted);
+            font-size: 0.95rem;
+            margin-bottom: 1.5rem;
+        }
+        .btn {
+            display: inline-block;
+            background-color: var(--accent-color);
+            color: #0f172a;
+            padding: 0.75rem 1.5rem;
+            border-radius: 6px;
+            text-decoration: none;
+            font-weight: bold;
+            text-align: center;
+            transition: background 0.2s;
+        }
+        .btn:hover {
+            background-color: #0ea5e9;
+        }
+        footer {
+            text-align: center;
+            padding: 2rem;
+            background-color: #090d16;
+            color: var(--text-muted);
+            border-top: 1px solid #334155;
+            margin-top: 4rem;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Global Digital Solutions</h1>
+        <p>Professional freelance services and digital products tailored for clients worldwide. Paid securely in USD or EUR.</p>
+    </header>
+
+    <div class="container">
+        <h2 class="section-title">Our Services & Products</h2>
+        
+        <div class="grid">
+            <!-- Card 1 -->
+            <div class="card">
+                <div>
+                    <h3>Translation & Copywriting</h3>
+                    <p>Precise document translation (PT-EN-ES) and engaging SEO copywriting for international brands and creators.</p>
+                </div>
+                <a href="mailto:seu-email@example.com?subject=Inquiry:%20Translation%20Services" class="btn">Hire Service</a>
+            </div>
+
+            <!-- Card 2 -->
+            <div class="card">
+                <div>
+                    <h3>Portuguese for Foreigners</h3>
+                    <p>Conversational and structured language lessons designed for expats, travelers, and foreign professionals.</p>
+                </div>
+                <a href="mailto:seu-email@example.com?subject=Inquiry:%20Portuguese%20Lessons" class="btn">Book Lesson</a>
+            </div>
+
+            <!-- Card 3 -->
+            <div class="card">
+                <div>
+                    <h3>Design & Branding</h3>
+                    <p>Modern visual identity, social media kits, and UI/UX assets to elevate your digital presence.</p>
+                </div>
+                <a href="mailto:seu-email@example.com?subject=Inquiry:%20Design%20Services" class="btn">Request Quote</a>
+            </div>
+
+            <!-- Card 4 -->
+            <div class="card">
+                <div>
+                    <h3>Programming & Tech</h3>
+                    <p>Custom web development, automation scripts, and technical consulting for small businesses.</p>
+                </div>
+                <a href="mailto:seu-email@example.com?subject=Inquiry:%20Tech%20Support" class="btn">Start Project</a>
+            </div>
+
+            <!-- Card 5 -->
+            <div class="card">
+                <div>
+                    <h3>Consulting & Strategy</h3>
+                    <p>One-on-one sessions helping you optimize digital processes, content strategies, or workflows.</p>
+                </div>
+                <a href="mailto:seu-email@example.com?subject=Inquiry:%20Consulting" class="btn">Schedule Session</a>
+            </div>
+
+            <!-- Card 6 -->
+            <div class="card">
+                <div>
+                    <h3>Digital Products</h3>
+                    <p>Exclusive e-books, templates, and ready-to-use digital assets delivered instantly worldwide.</p>
+                </div>
+                <a href="https://gumroad.com" target="_blank" class="btn">Buy Products</a>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <p>&copy; 2026 Global Digital Solutions. All rights reserved. Payments accepted via Wise, PayPal, or Stripe.</p>
+    </footer>
+
+</body>
+</html>
